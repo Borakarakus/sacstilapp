@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FaceShape AI & Image Editor",
+  "description": "An advanced tool that identifies face shapes (oval, square, diamond, etc.) and allows for AI-powered image editing like adding filters or removing background elements using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
